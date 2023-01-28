@@ -1,1 +1,1 @@
-Welcome to the GestionnaireMdP wiki!
+* [Website Wiki](Website)
