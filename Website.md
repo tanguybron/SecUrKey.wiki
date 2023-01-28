@@ -20,6 +20,9 @@ graph TD;
     Landing_page-->style_css;
     Join_page-->form_css;
     SignIn_page-->form_css;
+    Landing_page-->components_css;
+    Join_page--> components_css;
+    SignIn_page--> components_css;
     Dashboard-->dashboard_css;
 ```
 
